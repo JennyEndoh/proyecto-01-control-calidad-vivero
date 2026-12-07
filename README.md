@@ -1,3 +1,9 @@
+![Flor Iris](https://cdn.shopify.com/s/files/1/0915/4078/3477/files/flor-iris.jpg)
+
+**CURIOSIDAD**
+
+Su nombre viene de Iris, la diosa griega del arcoíris y mensajera de los dioses.
+_________________________________________________________________________________
 # 🌸 Proyecto 01 · Control de calidad en un vivero
 
 ## 📌 Descripción del proyecto
